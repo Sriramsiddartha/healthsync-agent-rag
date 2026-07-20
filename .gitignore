@@ -7,16 +7,35 @@ venv/
 env/
 ENV/
 
-# Databases
+# RAG Vector Store & Databases
+backend/rag_store/
 *.db
 *.sqlite3
+*.bin
+
+# Temporary & Working Markdown Files
+implementation_plan.md
+project_context_for_sharing.md
+task.md
+walkthrough.md
+
+# Extra / Unused Generated Directories
+my-app/
+
+# Node / Frontend Build
+frontend/node_modules/
+frontend/dist/
+node_modules/
+dist/
 
 # OS files
 .DS_Store
 Thumbs.db
 
-# IDEs
+# IDEs & Environment
 .idea/
 .vscode/
 *.swp
 *.swo
+.env
+.gemini/
